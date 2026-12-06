@@ -2,8 +2,7 @@
 
 A lightweight desktop ground station written in Python. It lets you watch, simulate, and log live flight data from **Ignis Frost** (a model rocket flight computer) and **Ignis Vayu** (a drone flight controller).
 
-![IGNIS-GCS Running](<img width="1639" height="861" alt="78" src="https://github.com/user-attachments/assets/0b32c9ce-7926-40c7-a7fb-7ae0040b7772" />
-)
+<img width="1639" height="861" alt="78" src="https://github.com/user-attachments/assets/b981960a-2bfc-449b-8f72-1b8df2f1eddc" />
 
 ---
 
